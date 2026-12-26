@@ -43,12 +43,12 @@ const Experience = () => (
     id="experience"
     eyebrow="Experience"
     title={<>Where technology meets <span className="text-gradient">business needs</span></>}
-    intro="Two current roles: platform operations at a digital education company, and building a digital product as a co-founder."
+    intro="Technical Project Manager at Capital Academy since 2024, with earlier frontend development and digital product work."
   >
     <div className="space-y-6 sm:space-y-8">
       {/* Capital Academy */}
       <article className="card card-hover spotlight reveal p-5 sm:p-8">
-        <RoleHeader role={ca.role} company={ca.company} url={ca.url} urlLabel={ca.urlLabel} period={ca.period} meta={ca.location} />
+        <RoleHeader role={ca.role} company={ca.company} url={ca.url} urlLabel={ca.urlLabel} period={ca.period} meta={`${ca.promotion} · ${ca.location}`} />
         <p className="mt-5 max-w-prose leading-relaxed text-ink-soft">{ca.description}</p>
 
         <div className="mt-6">

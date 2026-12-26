@@ -3,10 +3,10 @@
 
 export const profile = {
   name: "Saad Ismail",
-  title: "Technical Project & Product Coordinator",
-  focus: ["Frontend Development", "Technical Coordination", "AI-Assisted Workflows"],
+  title: "Technical Project Manager",
+  focus: ["Technical Project Management", "Frontend Development", "AI-Assisted Workflows"],
   summary:
-    "Computer Science graduate combining frontend development with technical coordination. I build websites with HTML, CSS, JavaScript, React and Next.js, working with companies as a freelancer and managing code with Git and GitHub, and I coordinate developers and designers from requirement to release. I use AI tools such as Claude, Codex and ChatGPT to build solutions faster, and I review and test what they produce. I also have a working knowledge of SQL and databases, which I am deepening alongside Python and data engineering.",
+    "Technical Project Manager at Capital Academy, where I have worked since May 2024 and was promoted from IT & Technical Project Coordinator. I lead website and platform work with developers and designers from requirement to release. My background is in Computer Science and frontend development: I have built websites for companies as a freelancer with HTML, CSS, JavaScript, React and Next.js, using Git and GitHub. I use AI tools such as Claude, Codex and ChatGPT to build solutions faster, and I review and test what they produce. I also have a working knowledge of SQL and databases, which I am deepening alongside Python and data engineering.",
   availability:
     "Open to suitable IT, digital product and technology operations opportunities.",
   location: "Lebanon",
@@ -17,13 +17,14 @@ export const profile = {
 
 export const facts = [
   { label: "Education", value: "B.Sc. Computer Science" },
-  { label: "Current role", value: "Capital Academy, since May 2024" },
+  { label: "Current role", value: "Technical Project Manager, Capital Academy" },
   { label: "Product", value: "Co-founder, Menuify" },
   { label: "Languages", value: "Arabic (native), English, French" },
 ];
 
 export const capitalAcademy = {
-  role: "IT & Technical Project Coordinator",
+  role: "Technical Project Manager",
+  promotion: "Promoted from IT & Technical Project Coordinator",
   company: "Capital Academy",
   url: "https://capitalacademy.ai/en",
   urlLabel: "capitalacademy.ai",
@@ -58,7 +59,7 @@ export const menuify = {
   company: "Menuify",
   url: "https://www.menuify-qr.com/",
   urlLabel: "menuify-qr.com",
-  period: "Current",
+  period: "Side project",
   problem:
     "Many small businesses share products through social media messages and take orders by hand. Menuify gives them an organised online presence: a digital menu or catalogue shared by link or QR code, with orders sent to WhatsApp or managed in an online store.",
   features: [
@@ -87,8 +88,8 @@ export const earlierRoles: { role: string; org: string; period: string; text?: s
   {
     role: "Web Developer",
     org: "Freelance, with a development partner",
-    period: "2021 – Present",
-    text: "Building websites for companies with HTML, CSS, JavaScript, React and Next.js, from requirements to delivery, with Git and GitHub for version control and AI tools to speed up development.",
+    period: "2021 – 2024",
+    text: "Built websites for companies with HTML, CSS, JavaScript, React and Next.js, from requirements to delivery, with Git and GitHub for version control and AI tools to speed up development.",
   },
   { role: "Front-End Developer", org: "Project-based development work", period: "2022 – 2024" },
   { role: "Coding Educator", org: "BrightChamps Academy", period: "2022 – 2024" },
@@ -138,7 +139,7 @@ export const caseStudies: CaseStudy[] = [
     problem:
       "Small businesses in Lebanon and Syria often share products through social media messages and take orders by hand, with no organised online presence.",
     role:
-      "Co-founder leading product direction, pricing and go-to-market, and coordinating development with my development partner.",
+      "Co-founder responsible for product direction, pricing and go-to-market, coordinating development with my development partner.",
     shipped: [
       "QR menus & digital catalogues",
       "WhatsApp ordering",

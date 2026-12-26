@@ -14,8 +14,8 @@ const Projects = () => (
   <Section
     id="work"
     eyebrow="Case studies"
-    title={<>Products I help <span className="text-gradient">deliver</span></>}
-    intro="Two products I work on today: the problem, my role and what shipped."
+    title={<>Products I helped <span className="text-gradient">deliver</span></>}
+    intro="Two products I have helped deliver: the problem, my role and what shipped."
   >
     <ul className="grid grid-cols-1 gap-5 lg:grid-cols-2 lg:gap-6">
       {caseStudies.map(({ title, context, url, urlLabel, visual, address, problem, role, shipped }, i) => (
