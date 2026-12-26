@@ -9,7 +9,7 @@ const Skills = () => (
       <div className="card card-hover spotlight reveal p-5 sm:p-7 lg:col-span-3">
         <h3 className="text-lg font-bold text-ink">Technical foundation</h3>
         <p className="mt-1 text-sm text-ink-muted">
-          Technologies used across my studies and development work — at different depths, not all in daily use.
+          Technologies used across my studies and development work, at different depths, not all in daily use.
         </p>
         <dl className="mt-6 space-y-5">
           {skills.map(({ group, items }) => (

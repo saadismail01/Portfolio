@@ -4,9 +4,9 @@
 export const profile = {
   name: "Saad Ismail",
   title: "Technical Project & Product Coordinator",
-  focus: ["Web Technology", "Technical Coordination", "AI-Assisted Workflows"],
+  focus: ["Frontend Development", "Technical Coordination", "AI-Assisted Workflows"],
   summary:
-    "Computer Science graduate working across IT operations, web technology and digital products. I coordinate with developers and designers, review web implementations, track and verify fixes, and translate business requirements into clear technical tasks. I work hands-on with AI tools such as Claude, Codex and ChatGPT for coding, research, documentation and troubleshooting — and review and test what they produce — and also generate videos with AI. Currently strengthening my foundations in SQL, Python and data engineering.",
+    "Computer Science graduate combining frontend development with technical coordination. I build websites with HTML, CSS, JavaScript, React and Next.js, working with companies as a freelancer and managing code with Git and GitHub, and I coordinate developers and designers from requirement to release. I use AI tools such as Claude, Codex and ChatGPT to build solutions faster, and I review and test what they produce. I also have a working knowledge of SQL and databases, which I am deepening alongside Python and data engineering.",
   availability:
     "Open to suitable IT, digital product and technology operations opportunities.",
   location: "Lebanon",
@@ -48,7 +48,7 @@ export const capitalAcademy = {
     "Review Figma designs against the implemented React interfaces and report visual, functional and implementation gaps.",
     "Track bugs with clear reproduction steps, coordinate fixes and verify the outcome; support testing of new features and production releases.",
     "Support colleagues with software, technical and internal workflow issues, and organise internal tasks in Word and Excel.",
-    "Use AI tools to understand unfamiliar code and concepts, investigate errors, break down requirements and draft documentation and bug reports — reviewing and testing the results before relying on them.",
+    "Use AI tools to understand unfamiliar code and concepts, investigate errors, break down requirements and draft documentation and bug reports, reviewing and testing the results before relying on them.",
   ],
   stack: ["React", "Figma", "QA & release testing", "Bug tracking", "Requirements", "Word & Excel", "AI-assisted research & documentation"],
 };
@@ -68,7 +68,7 @@ export const menuify = {
     "Product & category management",
     "Online store with cart, orders & stock",
     "Coupons, staff roles & sales analytics",
-    "English / Arabic interface",
+    "English and Arabic interface",
   ],
   contribution: [
     "Product direction and positioning",
@@ -80,11 +80,16 @@ export const menuify = {
     "Exploring expansion into new business sectors",
   ],
   why:
-    "Menuify means thinking about a product from every side — customer experience, operational workflows, features, technical implementation and commercial positioning.",
+    "Menuify means thinking about a product from every side: customer experience, operational workflows, features, technical implementation and commercial positioning.",
 };
 
-export const earlierRoles = [
-  { role: "Web Developer", org: "Freelance, with a development partner", period: "2021 – Present" },
+export const earlierRoles: { role: string; org: string; period: string; text?: string }[] = [
+  {
+    role: "Web Developer",
+    org: "Freelance, with a development partner",
+    period: "2021 – Present",
+    text: "Building websites for companies with HTML, CSS, JavaScript, React and Next.js, from requirements to delivery, with Git and GitHub for version control and AI tools to speed up development.",
+  },
   { role: "Front-End Developer", org: "Project-based development work", period: "2022 – 2024" },
   { role: "Coding Educator", org: "BrightChamps Academy", period: "2022 – 2024" },
   { role: "Internships", org: "Verozone Solutions EG · Genius House · Jinan University", period: "2022 – 2023" },
@@ -112,7 +117,7 @@ export const caseStudies: CaseStudy[] = [
     visual: "lms",
     address: "capitalacademy.ai",
     problem:
-      "A finance and trading education startup needed one platform for courses, digital books, podcasts, certificates and paid subscriptions — delivered by external developers and designers who needed clear direction.",
+      "A finance and trading education startup needed one platform for courses, digital books, podcasts, certificates and paid subscriptions, delivered by external developers and designers who needed clear direction.",
     role:
       "Coordinated between the business and the development and design team: requirements, Figma-vs-React review, bug tracking, release testing and integration follow-up.",
     shipped: [
@@ -139,7 +144,7 @@ export const caseStudies: CaseStudy[] = [
       "WhatsApp ordering",
       "Online store with cart, orders & stock",
       "Coupons, staff roles & sales analytics",
-      "English / Arabic interface",
+      "English and Arabic interface",
     ],
   },
 ];
@@ -157,7 +162,7 @@ export const work: WorkItem[] = [
   {
     title: "Management Systems",
     context: "SEG Company",
-    description: "Frontend for three internal management systems — Sam, Tom and Meters KEnergy — with API-driven interfaces.",
+    description: "Frontend for three internal management systems (Sam, Tom and Meters KEnergy) with API-driven interfaces.",
     tags: ["React", "Angular", "TypeScript"],
   },
   {
@@ -177,11 +182,11 @@ export const work: WorkItem[] = [
 ];
 
 export const skills = [
-  { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Angular", "Next.js", "Tailwind CSS", "Bootstrap", "Syncfusion"] },
-  { group: "Backend", items: ["PHP", "Laravel"] },
-  { group: "Data", items: ["SQL", "MySQL", "Prisma"] },
+  { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React", "Next.js", "TypeScript", "Angular", "Tailwind CSS", "Bootstrap", "Syncfusion"] },
+  { group: "Data", items: ["SQL", "MySQL", "Relational databases", "Prisma"] },
   { group: "Foundations", items: ["API concepts", "Web application architecture", "Responsive interfaces", "System analysis", "Software testing"] },
-  { group: "Tools", items: ["Git & GitHub", "Figma", "Word, Excel & PowerPoint", "Windows, macOS & Linux"] },
+  { group: "Version control", items: ["Git", "GitHub"] },
+  { group: "Tools", items: ["Figma", "Word, Excel & PowerPoint", "Windows, macOS & Linux"] },
 ];
 
 export const aiWorkflows = {
@@ -189,7 +194,7 @@ export const aiWorkflows = {
     "I use AI tools as working assistants, not as a replacement for judgement. Every output is reviewed, tested or checked against the source before I rely on it or pass it on.",
   tools: ["Claude", "Codex", "ChatGPT", "AI video generation"],
   areas: [
-    { title: "AI-assisted coding", text: "Writing, reading and debugging code with Claude, Codex and ChatGPT — every change reviewed and tested." },
+    { title: "Building with AI", text: "Building websites and web solutions with AI: writing, reading and debugging code with Claude, Codex and ChatGPT. Every change is reviewed and tested." },
     { title: "AI video generation", text: "Creating videos with AI generation tools." },
     { title: "Research & troubleshooting", text: "Investigating errors, exploring possible causes and comparing solutions." },
     { title: "Requirements & task breakdown", text: "Clarifying requirements and splitting complex work into concrete steps." },
@@ -213,7 +218,7 @@ export const development = {
     "Database design & relationships",
     "Python",
     "Data manipulation & transformation",
-    "ETL / ELT pipelines",
+    "ETL and ELT pipelines",
     "Data warehousing",
     "Workflow orchestration (Apache Airflow)",
   ],

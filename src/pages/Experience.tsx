@@ -132,15 +132,16 @@ const Experience = () => (
 
       {/* Earlier roles */}
       <div>
-        <h3 className="reveal mb-3 font-mono text-[11px] font-medium uppercase tracking-wider text-ink-muted">Earlier experience</h3>
+        <h3 className="reveal mb-3 font-mono text-[11px] font-medium uppercase tracking-wider text-ink-muted">Freelance &amp; earlier experience</h3>
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {earlierRoles.map(({ role, org, period }, i) => (
+          {earlierRoles.map(({ role, org, period, text }, i) => (
             <li key={role} className="card card-hover spotlight reveal p-4" style={{ "--d": `${i * 70}ms` } as React.CSSProperties}>
               <div className="flex items-start justify-between gap-3">
                 <p className="font-semibold text-ink">{role}</p>
                 <span className="shrink-0 font-mono text-[11px] text-ink-muted">{period}</span>
               </div>
               <p className="mt-1 text-sm text-ink-muted">{org}</p>
+              {text && <p className="mt-2 text-sm leading-relaxed text-ink-soft">{text}</p>}
             </li>
           ))}
         </ul>

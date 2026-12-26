@@ -78,7 +78,7 @@ const WorkflowConsole = () => {
         </ol>
 
         <figcaption className="border-t border-line px-4 py-3 text-xs text-ink-muted">
-          <span className="font-semibold text-ink-soft">How I work:</span> AI speeds up the steps — I review, test and verify the result.
+          <span className="font-semibold text-ink-soft">How I work:</span> AI speeds up the steps. I review, test and verify the result.
         </figcaption>
       </figure>
     </div>
